@@ -212,6 +212,17 @@ body {
   70%, 100% { transform: scale(2.4); opacity: 0; }
 }
 
+/* Punto "Finalizado": mismo tamaño que .live-dot, hueco y sin animación
+   (el sitio sigue online, pero ya no se desarrolla) */
+.done-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid var(--muted);
+  flex-shrink: 0;
+}
+
 /* ==========================================================================
    BOTONES
    ========================================================================== */

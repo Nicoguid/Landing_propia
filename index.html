@@ -28,8 +28,8 @@
   <link rel="preload" href="assets/fonts/geist-mono-500.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Tailwind compilado (npm run build) + estilos propios -->
-  <link rel="stylesheet" href="assets/css/tailwind.css?v=20261105h">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261105h">
+  <link rel="stylesheet" href="assets/css/tailwind.css?v=20261201a">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261201a">
 
   <script type="application/ld+json">
   {
@@ -169,18 +169,58 @@
       <div class="mb-16 max-w-2xl">
         <p class="section-kicker"><span data-i18n="projects.kicker">Trabajos reales</span></p>
         <h2 id="proyectos-title" class="section-title" data-reveal data-i18n-html="projects.title">
-          Proyectos que ya están <span class="tone">en producción.</span>
+          Proyectos reales, <span class="tone">online y en uso.</span>
         </h2>
         <p class="text-muted text-base mt-4 text-pretty" data-i18n="projects.sub">
-          Productos activos que atienden clientes todos los días.
+          Todos siguen abiertos al público. Algunos los sigo mejorando; otros ya están terminados.
         </p>
       </div>
 
       <div class="space-y-24 lg:space-y-32">
 
-        <!-- Caso 1: Dorear -->
+        <!-- Caso 1: Amancay (en producción) -->
         <article class="case grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           <div class="lg:col-span-7 browser-window">
+            <div class="browser-bar">
+              <div class="traffic-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <a href="https://amancaytienda.com.ar" target="_blank" rel="noopener noreferrer" class="address-pill" aria-label="Abrir amancaytienda.com.ar en una pestaña nueva" data-i18n-attr="aria-label:projects.open3"><svg aria-hidden="true"><use href="#i-lock"/></svg>amancaytienda.com.ar</a>
+              <button type="button" class="video-toggle" aria-pressed="false" aria-label="Pausar video" data-paused="false">
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.9l10.4-6.5a1 1 0 0 0 0-1.8L9.5 4.6A1 1 0 0 0 8 5.5z"/></svg>
+              </button>
+            </div>
+            <div class="browser-viewport">
+              <video class="case-video" muted loop playsinline preload="metadata" width="960" height="720"
+                     poster="assets/images/amancay-poster.webp" aria-label="Recorrido en video por la tienda online de Amancay" data-i18n-attr="aria-label:projects.video3">
+                <source src="assets/video/amancay.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 space-y-5">
+            <div class="flex items-center gap-4">
+              <span class="text-xs font-mono text-ok flex items-center gap-2"><span class="live-dot" aria-hidden="true"></span><span data-i18n="projects.live">En producción</span></span>
+            </div>
+            <h3 class="text-3xl font-medium text-fg tracking-[-0.03em]" translate="no">Amancay</h3>
+            <p class="font-mono text-xs text-accent" data-i18n="projects.cat3">E-commerce · Perfumería y bazar</p>
+            <p class="text-fg-soft leading-relaxed text-pretty" data-i18n="projects.desc3">
+              Tienda online para una perfumería de barrio en Almagro. Precio y stock a la vista, compra con retiro en el local o envío, y un panel para que el comercio actualice precios en masa cuando cambia la lista del proveedor.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="tag text-fg" data-i18n="projects.tag3a">Retiro en el local</span>
+              <span class="tag" data-i18n="projects.tag3b">Precios en masa</span>
+              <span class="tag text-ok" data-i18n="projects.tag3c">Pago con Mercado Pago</span>
+            </div>
+            <a href="https://amancaytienda.com.ar" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <span data-i18n="projects.visit3">Visitar tienda en vivo</span>
+              <span class="text-accent" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Caso 2: Dorear (finalizado) -->
+        <article class="case grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div class="lg:col-span-7 lg:order-2 browser-window">
             <div class="browser-bar">
               <div class="traffic-dots" aria-hidden="true"><span></span><span></span><span></span></div>
               <a href="https://dorear.com.ar" target="_blank" rel="noopener noreferrer" class="address-pill" aria-label="Abrir dorear.com.ar en una pestaña nueva" data-i18n-attr="aria-label:projects.open1"><svg aria-hidden="true"><use href="#i-lock"/></svg>dorear.com.ar</a>
@@ -197,9 +237,9 @@
             </div>
           </div>
 
-          <div class="lg:col-span-5 space-y-5">
+          <div class="lg:col-span-5 lg:order-1 space-y-5">
             <div class="flex items-center gap-4">
-              <span class="text-xs font-mono text-ok flex items-center gap-2"><span class="live-dot" aria-hidden="true"></span><span data-i18n="projects.live">En producción</span></span>
+              <span class="text-xs font-mono text-muted flex items-center gap-2"><span class="done-dot" aria-hidden="true"></span><span data-i18n="projects.done">Finalizado</span></span>
             </div>
             <h3 class="text-3xl font-medium text-fg tracking-[-0.03em]" translate="no">Dorear</h3>
             <p class="font-mono text-xs text-accent" data-i18n="projects.cat1">Catálogo digital QR · Gastronomía</p>
@@ -218,9 +258,9 @@
           </div>
         </article>
 
-        <!-- Caso 2: Splitealo -->
+        <!-- Caso 3: Splitealo (finalizado) -->
         <article class="case grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          <div class="lg:col-span-7 lg:order-2 browser-window">
+          <div class="lg:col-span-7 browser-window">
             <div class="browser-bar">
               <div class="traffic-dots" aria-hidden="true"><span></span><span></span><span></span></div>
               <a href="https://splitealo.site" target="_blank" rel="noopener noreferrer" class="address-pill" aria-label="Abrir splitealo.site en una pestaña nueva" data-i18n-attr="aria-label:projects.open2"><svg aria-hidden="true"><use href="#i-lock"/></svg>splitealo.site</a>
@@ -237,9 +277,9 @@
             </div>
           </div>
 
-          <div class="lg:col-span-5 lg:order-1 space-y-5">
+          <div class="lg:col-span-5 space-y-5">
             <div class="flex items-center gap-4">
-              <span class="text-xs font-mono text-ok flex items-center gap-2"><span class="live-dot" aria-hidden="true"></span><span data-i18n="projects.live">En producción</span></span>
+              <span class="text-xs font-mono text-muted flex items-center gap-2"><span class="done-dot" aria-hidden="true"></span><span data-i18n="projects.done">Finalizado</span></span>
             </div>
             <h3 class="text-3xl font-medium text-fg tracking-[-0.03em]" translate="no">Splitealo</h3>
             <p class="font-mono text-xs text-accent" data-i18n="projects.cat2">Web app · Gastos compartidos</p>
@@ -589,7 +629,7 @@
     <span class="wa-float-dot" aria-hidden="true"></span>
   </a>
 
-  <script src="assets/js/i18n.js?v=20261105h" defer></script>
-  <script src="assets/js/main.js?v=20261105h" defer></script>
+  <script src="assets/js/i18n.js?v=20261201a" defer></script>
+  <script src="assets/js/main.js?v=20261201a" defer></script>
 </body>
 </html>
